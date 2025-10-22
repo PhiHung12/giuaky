@@ -49,7 +49,7 @@
                     <tr>
                         <td>{{ $teacher->id }}</td>
                         <td>
-                            <img src="{{ secure_asset('storage/' . $teacher->profile_image) }}" alt="Ảnh giáo viên" width="30px" height="30px">
+                            <img src="{{ asset('storage/' . $teacher->profile_image) }}" alt="Ảnh giáo viên" width="30px" height="30px">
                         </td>
                         <td>{{ $teacher->name }}</td>
                         <td>{{ $teacher->email }}</td>
